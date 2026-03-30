@@ -1,11 +1,8 @@
 <!DOCTYPE html>
 <html>
 <body>
-
 <p>We will delete object properties with the delete keyword.</p>
-
 <p id="demo"></p>
-
 <script>
 var person = {
   firstname: "West",
@@ -15,10 +12,8 @@ var person = {
 };
 
 // add document code here
-
-
-
+delete person.age;
+document.getElementById("demo").innerHTML = person.firstname + " is " + person.age + " years old.";
 </script>
-
 </body>
 </html>
